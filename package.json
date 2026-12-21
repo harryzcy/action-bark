@@ -37,7 +37,7 @@
     "oxlint-tsgolint": "7.1.2000",
     "prettier": "3.10.3",
     "rolldown": "1.5.1",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   }
 }
