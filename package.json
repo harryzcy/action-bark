@@ -33,7 +33,7 @@
   "devDependencies": {
     "@tsconfig/node-lts": "26.0.1",
     "@types/node": "26.6.12",
-    "oxlint": "1.98.0",
+    "oxlint": "1.99.0",
     "oxlint-tsgolint": "7.1.2000",
     "prettier": "3.10.3",
     "rolldown": "1.5.1",
